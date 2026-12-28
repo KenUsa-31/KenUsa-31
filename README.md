@@ -63,7 +63,7 @@ I enjoy building full-stack projects and exploring Linux, secure coding practice
 ## Connect
 
 <p>
-  <a href="https://kenusa.dev">Portfolio</a> ·
+  <a href="https://kenusa.vercel.app">Portfolio</a> ·
   <a href="https://github.com/KenUsa-31">GitHub</a> ·
   <a href="https://www.linkedin.com/in/ken-d-usa-9a4561327/">LinkedIn</a> ·
   <a href="mailto:kusa_230000002006@uic.edu.ph">Email</a>

@@ -43,12 +43,12 @@ I enjoy building full-stack projects and exploring Linux, secure coding practice
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,kali,vscode,figma,github,zorinos" alt="Systems and tools" />
 </p>
 
-## Selected Projects
+## What I'm Working Toward
 
-- **TriLingua** — A multilingual translation system for English, Cebuano, and Filipino.
-- **TinyLearn** — A learning management system with assignments, grading, and role-based dashboards.
-- **ORBIT** — A library facility booking system developed for the UIC Library LRSC.
-- **LifeLine** — A dialysis education chatbot prototype using a reviewed knowledge base.
+- Growing as a full-stack developer with a security-focused mindset
+- Building useful, reliable, and easy-to-use web applications
+- Applying secure coding practices to real-world projects
+- Developing my skills through hands-on work and continuous learning
 
 ## GitHub Activity
 

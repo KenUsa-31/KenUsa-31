@@ -40,7 +40,7 @@ I enjoy building full-stack projects and exploring Linux, secure coding practice
 ### Systems and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,kali,vscode,figma,github" alt="Systems and tools" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,kali,vscode,figma,github,zorinos" alt="Systems and tools" />
 </p>
 
 ## Selected Projects

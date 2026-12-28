@@ -40,7 +40,12 @@ I enjoy building full-stack projects and exploring Linux, secure coding practice
 ### Systems and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,kali,vscode,figma,github,zorinos" alt="Systems and tools" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,kali,vscode,figma,github" alt="Linux, Ubuntu, Windows, Kali, VS Code, Figma, and GitHub logos" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Zorin_OS.svg" alt="Zorin OS logo" height="48" />
+</p>
+
+<p>
+  Zorin OS logo: <a href="https://commons.wikimedia.org/wiki/File:Zorin_OS.svg">Wikimedia Commons</a> · CC BY-SA 3.0
 </p>
 
 ## What I'm Working Toward
@@ -65,7 +70,24 @@ I enjoy building full-stack projects and exploring Linux, secure coding practice
 <p>
   <a href="https://kenusa.vercel.app">Portfolio</a> ·
   <a href="https://github.com/KenUsa-31">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/ken-d-usa-9a4561327/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/ken-d-usa-9a4561327/">LinkedIn</a> ·# 👋 Hi, I'm Ken Andrei Usa
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E6B0E&center=true&vCenter=true&width=700&lines=%3E+Ken+Andrei+Usa;%3E+Web+Developer;%3E+Cybersecurity+Learner;%3E+Building+with+security+in+mind" alt="Typing introduction" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=KenUsa-31&style=flat-square&color=0E6B0E&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
+---
+
+## About Me
+
+I'm **Ken Andrei Usa**, a web developer and IT student based in Davao City, Philippines. I'm interested in cybersecurity and learning how to build, understand, and improve the security of web applications.
+
+I enjoy building full-stack projects and exploring Linux, secure coding practices, and the fundamentals of web and network security.
+
   <a href="mailto:kusa_230000002006@uic.edu.ph">Email</a>
 </p>
 
